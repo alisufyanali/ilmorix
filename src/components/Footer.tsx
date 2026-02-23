@@ -17,17 +17,17 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-primary-foreground/60 mb-6">
-              Dubai's premier digital agency delivering innovative web, app, and marketing solutions for enterprises across the UAE and beyond.
+              Pakistan's premier digital agency delivering innovative web, app, and marketing solutions for enterprises across the Pakistan and beyond.
             </p>
             <div className="space-y-3">
-              <a href="mailto:info@nexusdigital.ae" className="flex items-center gap-2 text-sm hover:text-gold transition-colors">
-                <Mail className="w-4 h-4 text-gold" /> info@nexusdigital.ae
+              <a href="mailto:info@ilmorix.com" className="flex items-center gap-2 text-sm hover:text-gold transition-colors">
+                <Mail className="w-4 h-4 text-gold" /> info@ilmorix.com
               </a>
-              <a href="tel:+97141234567" className="flex items-center gap-2 text-sm hover:text-gold transition-colors">
-                <Phone className="w-4 h-4 text-gold" /> +971 4 123 4567
+              <a href="tel:+923241287469" className="flex items-center gap-2 text-sm hover:text-gold transition-colors">
+                <Phone className="w-4 h-4 text-gold" /> +92 324 1287469
               </a>
               <p className="flex items-center gap-2 text-sm">
-                <MapPin className="w-4 h-4 text-gold" /> Dubai, UAE
+                <MapPin className="w-4 h-4 text-gold" /> Karachi ,Pakistan
               </p>
             </div>
           </div>
@@ -72,7 +72,7 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-semibold text-primary-foreground mb-6">Stay Updated</h4>
             <p className="text-sm text-primary-foreground/60 mb-4">
-              Get the latest insights on digital marketing, web development, and technology trends in Dubai.
+              Get the latest insights on digital marketing, web development, and technology trends in Pakistan.
             </p>
             <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
               <input

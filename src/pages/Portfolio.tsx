@@ -18,11 +18,11 @@ const projects = [
     results: "300% increase in online inquiries",
   },
   {
-    id: "dubaifresh",
-    title: "DubaiFresh E-Commerce App",
+    id: "pakistanfresh",
+    title: "PakistanFresh E-Commerce App",
     category: "App",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
-    description: "Full-featured grocery delivery app serving 50,000+ customers across Dubai.",
+    description: "Full-featured grocery delivery app serving 50,000+ customers across Pakistan.",
     results: "50K+ downloads in 3 months",
   },
   {
@@ -30,7 +30,7 @@ const projects = [
     title: "Gulf Finance SEO Campaign",
     category: "Marketing",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-    description: "Comprehensive SEO strategy targeting high-value financial keywords in the UAE market.",
+    description: "Comprehensive SEO strategy targeting high-value financial keywords in the Pakistan market.",
     results: "450% organic traffic growth",
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     title: "Emirates Tech Rebrand",
     category: "Design",
     image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
-    description: "Complete brand identity redesign for a leading UAE technology company.",
+    description: "Complete brand identity redesign for a leading Pakistan technology company.",
     results: "Brand recognition up 200%",
   },
   {
@@ -72,7 +72,7 @@ const Portfolio = () => {
     <Layout>
       <SEOHead
         title="Portfolio - Our Work"
-        description="Explore NexusDigital's portfolio of web development, app development, digital marketing, and design projects delivered for leading UAE businesses."
+        description="Explore Ilmorix's portfolio of web development, app development, digital marketing, and design projects delivered for leading Pakistan businesses."
       />
 
       <section className="bg-gradient-navy section-padding">
@@ -85,7 +85,7 @@ const Portfolio = () => {
               Projects That <span className="text-gradient-gold">Deliver Results</span>
             </h1>
             <p className="text-lg text-primary-foreground/70 leading-relaxed">
-              Discover how we've helped UAE enterprises achieve digital excellence.
+              Discover how we've helped Pakistan enterprises achieve digital excellence.
             </p>
           </motion.div>
         </div>

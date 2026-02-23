@@ -6,21 +6,21 @@ import SEOHead from "@/components/SEOHead";
 
 const posts = [
   {
-    slug: "digital-marketing-dubai-2025",
-    title: "The Ultimate Guide to Digital Marketing in Dubai (2025)",
-    excerpt: "Discover the most effective digital marketing strategies for businesses in Dubai and the UAE. From SEO and PPC to social media, learn what works in this unique market.",
+    slug: "digital-marketing-pakistan-2025",
+    title: "The Ultimate Guide to Digital Marketing in Pakistan (2025)",
+    excerpt: "Discover the most effective digital marketing strategies for businesses in Pakistan. From SEO and PPC to social media, learn what works in this unique market.",
     category: "Digital Marketing",
-    author: "NexusDigital Team",
+    author: "Ilmorix Team",
     date: "February 15, 2025",
     readTime: "8 min read",
     image: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=600&h=400&fit=crop",
   },
   {
-    slug: "web-app-development-trends-uae",
-    title: "Web & App Development Trends Shaping the UAE in 2025",
-    excerpt: "Explore the latest web and mobile app development trends driving innovation across the UAE. AI integration, progressive web apps, and more.",
+    slug: "web-app-development-trends-pakistan",
+    title: "Web & App Development Trends Shaping the Pakistan in 2025",
+    excerpt: "Explore the latest web and mobile app development trends driving innovation across the Pakistan. AI integration, progressive web apps, and more.",
     category: "Development",
-    author: "NexusDigital Team",
+    author: "Ilmorix Team",
     date: "February 8, 2025",
     readTime: "6 min read",
     image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop",
@@ -37,7 +37,7 @@ const Blog = () => {
     <Layout>
       <SEOHead
         title="Blog - Digital Insights"
-        description="Stay ahead with NexusDigital's expert insights on digital marketing, web development, and technology trends in Dubai and the UAE."
+        description="Stay ahead with Ilmorix's expert insights on digital marketing, web development, and technology trends in Pakistan."
       />
 
       <section className="bg-gradient-navy section-padding">
@@ -50,7 +50,7 @@ const Blog = () => {
               Digital <span className="text-gradient-gold">Insights</span> & Trends
             </h1>
             <p className="text-lg text-primary-foreground/70 leading-relaxed">
-              Expert perspectives on digital marketing, technology, and business growth in the UAE.
+              Expert perspectives on digital marketing, technology, and business growth in the Pakistan.
             </p>
           </motion.div>
         </div>

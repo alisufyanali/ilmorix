@@ -17,8 +17,8 @@ const serviceCategories = [
     icon: BarChart3,
     title: "Digital Marketing",
     href: "/services/digital-marketing",
-    description: "Data-driven marketing strategies designed to dominate the Dubai and UAE digital landscape.",
-    items: ["SEO Services (Dubai-focused)", "Local SEO Dubai", "Technical SEO", "E-commerce SEO", "Google Ads (PPC)", "Social Media Marketing", "Conversion Rate Optimization (CRO)"],
+    description: "Data-driven marketing strategies designed to dominate the Pakistan and UAE digital landscape.",
+    items: ["SEO Services (Pakistan-focused)", "Local SEO Pakistan", "Technical SEO", "E-commerce SEO", "Google Ads (PPC)", "Social Media Marketing", "Conversion Rate Optimization (CRO)"],
   },
   {
     icon: Palette,
@@ -43,8 +43,8 @@ const Services = () => {
   return (
     <Layout>
       <SEOHead
-        title="Digital Services in Dubai"
-        description="Explore NexusDigital's comprehensive digital services including web development, app development, SEO, digital marketing, and branding solutions in Dubai, UAE."
+        title="Digital Services in Pakistan"
+        description="Explore Ilmorix's comprehensive digital services including web development, app development, SEO, digital marketing, and branding solutions in Karachi , Pakistan."
       />
 
       <section className="bg-gradient-navy section-padding">

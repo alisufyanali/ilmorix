@@ -19,9 +19,9 @@ interface ServiceDetail {
 const serviceData: Record<string, ServiceDetail> = {
   "web-app-development": {
     title: "Web & App Development",
-    headline: "Enterprise-Grade Web & App Development in Dubai",
+    headline: "Enterprise-Grade Web & App Development in Pakistan",
     description: "We build high-performance websites, web applications, and mobile apps that drive business growth. From corporate websites to complex enterprise platforms, our development team delivers scalable, secure, and future-proof digital solutions.",
-    metaDescription: "Professional web development, mobile app development, and custom software solutions in Dubai. Enterprise-grade quality for UAE businesses.",
+    metaDescription: "Professional web development, mobile app development, and custom software solutions in Pakistan. Enterprise-grade quality for Pakistan businesses.",
     benefits: [
       "Custom-built solutions tailored to your business needs",
       "Scalable architecture for future growth",
@@ -38,7 +38,7 @@ const serviceData: Record<string, ServiceDetail> = {
       { step: "Launch & Support", description: "Seamless deployment with ongoing monitoring and optimization." },
     ],
     whyUs: [
-      "15+ years of development expertise",
+      "5+ years of development expertise",
       "Full-stack team of senior engineers",
       "Agile methodology for faster delivery",
       "100% custom code — no templates",
@@ -48,11 +48,11 @@ const serviceData: Record<string, ServiceDetail> = {
   },
   "digital-marketing": {
     title: "Digital Marketing",
-    headline: "Results-Driven Digital Marketing in Dubai",
-    description: "Dominate the UAE digital landscape with our comprehensive marketing services. From SEO and PPC to social media marketing, we deliver data-driven strategies that generate qualified leads and maximize ROI.",
-    metaDescription: "Expert SEO, PPC, and social media marketing services in Dubai. Data-driven digital marketing strategies for UAE businesses.",
+    headline: "Results-Driven Digital Marketing in Pakistan",
+    description: "Dominate the Pakistan digital landscape with our comprehensive marketing services. From SEO and PPC to social media marketing, we deliver data-driven strategies that generate qualified leads and maximize ROI.",
+    metaDescription: "Expert SEO, PPC, and social media marketing services in Pakistan. Data-driven digital marketing strategies for Pakistan businesses.",
     benefits: [
-      "Higher Google rankings for Dubai-specific keywords",
+      "Higher Google rankings for Pakistan-specific keywords",
       "Increased qualified lead generation",
       "Measurable ROI on every campaign",
       "Local market expertise and insights",
@@ -67,19 +67,19 @@ const serviceData: Record<string, ServiceDetail> = {
       { step: "Reporting & Scaling", description: "Transparent reporting with actionable insights for scaling success." },
     ],
     whyUs: [
-      "Deep understanding of UAE market dynamics",
+      "Deep understanding of Pakistan market dynamics",
       "Google Partner certified team",
-      "Proven track record with 200+ campaigns",
+      "Proven track record with 100+ campaigns",
       "Full transparency — no hidden costs",
       "Dedicated account manager",
     ],
-    subServices: ["SEO Services (Dubai-focused)", "Local SEO Dubai", "Technical SEO", "E-commerce SEO", "Google Ads (PPC)", "Social Media Marketing", "Conversion Rate Optimization (CRO)"],
+    subServices: ["SEO Services (Pakistan-focused)", "Local SEO Pakistan", "Technical SEO", "E-commerce SEO", "Google Ads (PPC)", "Social Media Marketing", "Conversion Rate Optimization (CRO)"],
   },
   "creative-branding": {
     title: "Creative & Branding",
-    headline: "Premium Creative & Branding Solutions in Dubai",
-    description: "Elevate your brand with world-class design and branding services. We create visual identities and digital experiences that communicate trust, innovation, and excellence — the hallmarks of successful UAE businesses.",
-    metaDescription: "Professional graphic design, UI/UX design, and brand identity services in Dubai. Premium creative solutions for UAE enterprises.",
+    headline: "Premium Creative & Branding Solutions in Pakistan",
+    description: "Elevate your brand with world-class design and branding services. We create visual identities and digital experiences that communicate trust, innovation, and excellence — the hallmarks of successful Pakistan businesses.",
+    metaDescription: "Professional graphic design, UI/UX design, and brand identity services in Pakistan. Premium creative solutions for Pakistan enterprises.",
     benefits: [
       "Distinctive brand identity that stands out",
       "Consistent visual language across all touchpoints",
@@ -200,7 +200,7 @@ const ServiceDetail = () => {
       {/* Why Us */}
       <section className="section-padding bg-gradient-navy">
         <div className="container-wide">
-          <SectionHeading label="Why Us" title={`Why Choose NexusDigital for ${service.title}`} light />
+          <SectionHeading label="Why Us" title={`Why Choose Ilmorix for ${service.title}`} light />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
             {service.whyUs.map((w) => (
               <div key={w} className="flex items-center gap-3 p-4 rounded-xl border border-primary-foreground/10 bg-primary-foreground/5">

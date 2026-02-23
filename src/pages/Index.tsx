@@ -4,12 +4,12 @@ import { ArrowRight, Globe, BarChart3, Palette, Smartphone, Shield, Zap, Users, 
 import Layout from "@/components/Layout";
 import SEOHead from "@/components/SEOHead";
 import SectionHeading from "@/components/SectionHeading";
-import heroDubai from "@/assets/hero-dubai.jpg";
+import hero from "@/assets/hero.jpg";
 
 const stats = [
-  { value: "200+", label: "Projects Delivered" },
-  { value: "50+", label: "Enterprise Clients" },
-  { value: "15+", label: "Years Experience" },
+  { value: "100+", label: "Projects Delivered" },
+  { value: "10+", label: "Enterprise Clients" },
+  { value: "5+", label: "Years Experience" },
   { value: "98%", label: "Client Retention" },
 ];
 
@@ -23,7 +23,7 @@ const services = [
   {
     icon: BarChart3,
     title: "Digital Marketing",
-    description: "SEO, PPC, and social media strategies tailored for the Dubai market to drive qualified leads and conversions.",
+    description: "SEO, PPC, and social media strategies tailored for the Pakistan market to drive qualified leads and conversions.",
     href: "/services/digital-marketing",
   },
   {
@@ -43,13 +43,13 @@ const testimonials = [
   {
     name: "Ahmed Al Maktoum",
     role: "CEO, Al Maktoum Properties",
-    quote: "NexusDigital transformed our online presence completely. Their deep understanding of the Dubai market and enterprise-level quality is unmatched.",
+    quote: "Ilmorix transformed our online presence completely. Their deep understanding of the Pakistan market and enterprise-level quality is unmatched.",
     rating: 5,
   },
   {
     name: "Sarah Johnson",
     role: "Marketing Director, Gulf Enterprises",
-    quote: "The ROI from their digital marketing campaigns exceeded our expectations. They truly understand what works in the UAE market.",
+    quote: "The ROI from their digital marketing campaigns exceeded our expectations. They truly understand what works in the Pakistan market.",
     rating: 5,
   },
   {
@@ -67,7 +67,7 @@ const portfolioHighlights = [
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop",
   },
   {
-    title: "DubaiFresh E-Commerce",
+    title: "PakistanFresh E-Commerce",
     category: "App Development",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
   },
@@ -99,32 +99,32 @@ const Index = () => {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "NexusDigital",
-    description: "Dubai's premier digital agency for web development, digital marketing, and creative branding.",
-    url: "https://nexusdigital.ae",
-    address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
+    name: "Ilmorix",
+    description: "Pakistan's premier digital agency for web development, digital marketing, and creative branding.",
+    url: "https://lmorix.com",
+    address: { "@type": "PostalAddress", addressLocality: "Pakistan", addressCountry: "AE" },
     sameAs: [],
   };
 
   return (
     <Layout>
       <SEOHead
-        title="Dubai's Leading Digital Agency"
-        description="NexusDigital is Dubai's premier digital agency offering web development, mobile app development, SEO, digital marketing, and branding services for enterprises across the UAE."
+        title="Pakistan's Leading Digital Agency"
+        description="Ilmorix is Pakistan's premier digital agency offering web development, mobile app development, SEO, digital marketing, and branding services for enterprises across the Pakistan."
         schema={schema}
       />
 
       {/* Hero */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-gradient-hero">
         <div className="absolute inset-0">
-          <img src={heroDubai} alt="Dubai skyline at dusk" className="w-full h-full object-cover opacity-30" loading="eager" />
+          <img src={hero} alt="Pakistan skyline at dusk" className="w-full h-full object-cover opacity-30" loading="eager" />
           <div className="absolute inset-0 bg-gradient-hero opacity-80" />
         </div>
         <div className="relative container-wide section-padding">
           <div className="max-w-3xl">
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
               <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6 bg-gold/20 text-gold border border-gold/30">
-                #1 Digital Agency in Dubai
+                #1 Digital Agency in Pakistan
               </span>
             </motion.div>
             <motion.h1
@@ -135,7 +135,7 @@ const Index = () => {
             >
               We Build Digital
               <br />
-              <span className="text-gradient-gold">Empires</span> in Dubai
+              <span className="text-gradient-gold">Empires</span> in Pakistan
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 30 }}
@@ -143,7 +143,7 @@ const Index = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-lg md:text-xl text-primary-foreground/70 mb-10 max-w-2xl leading-relaxed"
             >
-              Enterprise-grade web development, digital marketing, and creative branding solutions trusted by leading businesses across the UAE.
+              Enterprise-grade web development, digital marketing, and creative branding solutions trusted by leading businesses across the Pakistan.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -194,7 +194,7 @@ const Index = () => {
           <SectionHeading
             label="What We Do"
             title="Digital Services That Drive Growth"
-            description="From concept to execution, we deliver comprehensive digital solutions tailored for the UAE's most ambitious businesses."
+            description="From concept to execution, we deliver comprehensive digital solutions tailored for the Pakistan's most ambitious businesses."
           />
           <motion.div
             variants={container}
@@ -228,8 +228,8 @@ const Index = () => {
       <section className="section-padding bg-gradient-navy">
         <div className="container-wide">
           <SectionHeading
-            label="Why NexusDigital"
-            title="The Dubai Digital Partner You Can Trust"
+            label="Why Ilmorix"
+            title="The Pakistan Digital Partner You Can Trust"
             description="We combine technical excellence with deep market knowledge to deliver results that matter."
             light
           />
@@ -260,7 +260,7 @@ const Index = () => {
         <div className="container-wide">
           <SectionHeading
             label="Industries We Serve"
-            title="Powering Success Across Key UAE Sectors"
+            title="Powering Success Across Key Pakistan Sectors"
             description="Deep industry expertise to deliver solutions that address your sector's unique challenges."
           />
           <motion.div
@@ -289,7 +289,7 @@ const Index = () => {
           <SectionHeading
             label="Our Work"
             title="Featured Projects"
-            description="A glimpse of the enterprise-level solutions we've delivered for leading UAE businesses."
+            description="A glimpse of the enterprise-level solutions we've delivered for leading Pakistan businesses."
           />
           <motion.div
             variants={container}
@@ -333,7 +333,7 @@ const Index = () => {
         <div className="container-wide">
           <SectionHeading
             label="Testimonials"
-            title="Trusted by Dubai's Leading Businesses"
+            title="Trusted by Pakistan's Leading Businesses"
             description="Don't just take our word for it — hear from the enterprises we've helped succeed."
           />
           <motion.div
@@ -378,7 +378,7 @@ const Index = () => {
               Ready to Dominate <span className="text-gradient-gold">Digital</span>?
             </h2>
             <p className="text-lg text-primary-foreground/70 mb-10 max-w-2xl mx-auto">
-              Let's discuss how we can transform your digital presence and drive measurable growth for your business in the UAE.
+              Let's discuss how we can transform your digital presence and drive measurable growth for your business in the Pakistan.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -388,7 +388,7 @@ const Index = () => {
                 Get Your Free Consultation <ArrowRight className="w-4 h-4" />
               </Link>
               <a
-                href="https://wa.me/97141234567"
+                href="https://wa.me/923241287469"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-lg border border-primary-foreground/20 text-primary-foreground font-semibold hover:bg-primary-foreground/5 transition-colors"

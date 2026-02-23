@@ -37,8 +37,8 @@ const About = () => {
   return (
     <Layout>
       <SEOHead
-        title="About Us - Dubai Digital Agency"
-        description="Learn about NexusDigital, Dubai's trusted digital agency with 15+ years of experience delivering enterprise-grade web, app, and marketing solutions across the UAE."
+        title="About Us - Pakistan Digital Agency"
+        description="Learn about Ilmorix, Pakistan's trusted digital agency with 5+ years of experience delivering enterprise-grade web, app, and marketing solutions across the Pakistan."
       />
 
       {/* Hero */}
@@ -46,13 +46,13 @@ const About = () => {
         <div className="container-wide">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="max-w-3xl">
             <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6 bg-gold/20 text-gold border border-gold/30">
-              About NexusDigital
+              About Ilmorix
             </span>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-tight mb-6">
-              Dubai's Trusted <span className="text-gradient-gold">Digital Partner</span>
+              Pakistan's Trusted <span className="text-gradient-gold">Digital Partner</span>
             </h1>
             <p className="text-lg text-primary-foreground/70 leading-relaxed">
-              For over 15 years, we've been helping enterprises across the UAE transform their digital presence, drive growth, and build lasting competitive advantages.
+              For over 15 years, we've been helping enterprises across the Pakistan transform their digital presence, drive growth, and build lasting competitive advantages.
             </p>
           </motion.div>
         </div>
@@ -68,7 +68,7 @@ const About = () => {
               </div>
               <h2 className="font-display text-2xl font-bold text-foreground mb-4">Our Mission</h2>
               <p className="text-muted-foreground leading-relaxed">
-                To empower UAE businesses with world-class digital solutions that drive measurable growth, enhance brand authority, and create lasting competitive advantages in an increasingly digital marketplace.
+                To empower Pakistan businesses with world-class digital solutions that drive measurable growth, enhance brand authority, and create lasting competitive advantages in an increasingly digital marketplace.
               </p>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="p-8 rounded-2xl bg-card border border-border">
@@ -89,7 +89,7 @@ const About = () => {
         <div className="container-wide">
           <SectionHeading
             label="Our Values"
-            title="Why Businesses Trust NexusDigital"
+            title="Why Businesses Trust Ilmorix"
             description="We've built our reputation on four core pillars that guide every project and every client relationship."
           />
           <motion.div variants={container} initial="hidden" whileInView="show" viewport={{ once: true }} className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -131,10 +131,10 @@ const About = () => {
               className="grid grid-cols-2 gap-6"
             >
               {[
-                { value: "200+", label: "Projects" },
-                { value: "50+", label: "Clients" },
-                { value: "15+", label: "Years" },
-                { value: "30+", label: "Experts" },
+                { value: "100+", label: "Projects" },
+                { value: "10+", label: "Clients" },
+                { value: "5+", label: "Years" },
+                { value: "10+", label: "Experts" },
               ].map((s) => (
                 <div key={s.label} className="p-6 rounded-xl bg-gradient-navy text-center">
                   <div className="font-display text-3xl font-bold text-gold mb-1">{s.value}</div>
@@ -154,7 +154,7 @@ const About = () => {
               Let's Build Something <span className="text-gradient-gold">Extraordinary</span>
             </h2>
             <p className="text-lg text-primary-foreground/70 mb-8 max-w-2xl mx-auto">
-              Ready to partner with Dubai's most trusted digital agency? Let's discuss your next project.
+              Ready to partner with Pakistan's most trusted digital agency? Let's discuss your next project.
             </p>
             <Link to="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-lg bg-gradient-royal text-primary-foreground font-semibold hover:opacity-90 transition-opacity shadow-gold">
               Start a Conversation <ArrowRight className="w-4 h-4" />

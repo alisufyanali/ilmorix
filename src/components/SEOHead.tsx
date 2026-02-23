@@ -10,7 +10,7 @@ interface SEOHeadProps {
 }
 
 const SEOHead = ({ title, description, canonical, ogImage, type = "website", schema }: SEOHeadProps) => {
-  const siteName = "NexusDigital - Dubai's Premier Digital Agency";
+  const siteName = "Ilmorix - Pakistan's Premier Digital Agency";
   const fullTitle = `${title} | ${siteName}`;
 
   return (

@@ -26,22 +26,31 @@ const Navbar = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-md border-b border-primary-foreground/10">
       <nav className="container-wide flex items-center justify-between h-20 px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-lg bg-gradient-royal flex items-center justify-center">
-            <span className="font-display font-bold text-lg text-primary-foreground">N</span>
-          </div>
-          <span className="font-display font-bold text-xl text-primary-foreground">
-            Nexus<span className="text-gold">Digital</span>
-          </span>
+
+        {/* ── LOGO ── */}
+        <Link to="/" className="flex items-center">
+          <img
+            src="logo.png"
+            alt="Ilmorix — Knowledge Sparks Innovation"
+            className="
+              h-10          /* mobile: 40px tall */
+              sm:h-12       /* tablet: 48px tall */
+              lg:h-20        /* desktop: 80px tall */
+              w-auto        /* maintain aspect ratio */
+              object-contain
+              select-none
+            "
+            draggable={false}
+          />
         </Link>
 
-        {/* Desktop Nav */}
+        {/* ── Desktop Nav ── */}
         <div className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
             <div key={link.name} className="relative group">
               {link.children ? (
                 <button
-                  className={`flex items-center gap-1 text-sm font-medium transition-colors text-primary-foreground/80 hover:text-gold`}
+                  className="flex items-center gap-1 text-sm font-medium transition-colors text-primary-foreground/80 hover:text-gold"
                 >
                   {link.name}
                   <ChevronDown className="w-3.5 h-3.5" />
@@ -49,15 +58,15 @@ const Navbar = () => {
               ) : (
                 <Link
                   to={link.href}
-                  className={`text-sm font-medium transition-colors ${
-                    location.pathname === link.href
+                  className={`text-sm font-medium transition-colors ${location.pathname === link.href
                       ? "text-gold"
                       : "text-primary-foreground/80 hover:text-gold"
-                  }`}
+                    }`}
                 >
                   {link.name}
                 </Link>
               )}
+
               {link.children && (
                 <div className="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                   <div className="bg-card rounded-lg shadow-strong border border-border p-2 min-w-[220px]">
@@ -77,6 +86,7 @@ const Navbar = () => {
           ))}
         </div>
 
+        {/* ── CTA Button ── */}
         <div className="hidden lg:flex items-center gap-4">
           <Link
             to="/contact"
@@ -86,23 +96,24 @@ const Navbar = () => {
           </Link>
         </div>
 
-        {/* Mobile Toggle */}
+        {/* ── Mobile Toggle ── */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden text-primary-foreground"
+          className="lg:hidden text-primary-foreground p-1"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </nav>
 
-      {/* Mobile Menu */}
+      {/* ── Mobile Menu ── */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-navy border-t border-primary-foreground/10"
+            className="lg:hidden bg-navy border-t border-primary-foreground/10 overflow-hidden"
           >
             <div className="px-4 py-6 space-y-2">
               {navLinks.map((link) => (
@@ -114,38 +125,48 @@ const Navbar = () => {
                         className="flex items-center justify-between w-full py-3 text-primary-foreground/80 text-sm font-medium"
                       >
                         {link.name}
-                        <ChevronDown className={`w-4 h-4 transition-transform ${servicesOpen ? "rotate-180" : ""}`} />
+                        <ChevronDown
+                          className={`w-4 h-4 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""
+                            }`}
+                        />
                       </button>
-                      {servicesOpen && (
-                        <div className="pl-4 space-y-1">
-                          {link.children.map((child) => (
-                            <Link
-                              key={child.name}
-                              to={child.href}
-                              onClick={() => setMobileOpen(false)}
-                              className="block py-2 text-sm text-primary-foreground/60 hover:text-gold"
-                            >
-                              {child.name}
-                            </Link>
-                          ))}
-                        </div>
-                      )}
+                      <AnimatePresence>
+                        {servicesOpen && (
+                          <motion.div
+                            initial={{ opacity: 0, height: 0 }}
+                            animate={{ opacity: 1, height: "auto" }}
+                            exit={{ opacity: 0, height: 0 }}
+                            className="pl-4 space-y-1 overflow-hidden"
+                          >
+                            {link.children.map((child) => (
+                              <Link
+                                key={child.name}
+                                to={child.href}
+                                onClick={() => setMobileOpen(false)}
+                                className="block py-2 text-sm text-primary-foreground/60 hover:text-gold transition-colors"
+                              >
+                                {child.name}
+                              </Link>
+                            ))}
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
                     </>
                   ) : (
                     <Link
                       to={link.href}
                       onClick={() => setMobileOpen(false)}
-                      className={`block py-3 text-sm font-medium ${
-                        location.pathname === link.href
+                      className={`block py-3 text-sm font-medium transition-colors ${location.pathname === link.href
                           ? "text-gold"
                           : "text-primary-foreground/80 hover:text-gold"
-                      }`}
+                        }`}
                     >
                       {link.name}
                     </Link>
                   )}
                 </div>
               ))}
+
               <Link
                 to="/contact"
                 onClick={() => setMobileOpen(false)}
