@@ -30,7 +30,7 @@ const Navbar = () => {
         {/* ── LOGO ── */}
         <Link to="/" className="flex items-center">
           <img
-            src="logo.png"
+            src="/logo.png"
             alt="Ilmorix — Knowledge Sparks Innovation"
             className="
               h-10          /* mobile: 40px tall */
